@@ -26,6 +26,6 @@
 
 ## Внешний вид
 
-![whois-geo-ip-1.png](https://nuk-svk.ru/images/[whois-geo-ip-1.png)
+![whois-geo-ip-1.png](https://nuk-svk.ru/images/(whois-geo-ip-1.png)
 
-![whois-geo-ip-2.png](https://nuk-svk.ru/images/[whois-geo-ip-2.png)
+![whois-geo-ip-2.png](https://nuk-svk.ru/images/(whois-geo-ip-2.png)
